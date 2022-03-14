@@ -13,5 +13,6 @@ Question: How are Linkedlists crucial for a Queue?
 Questions: What is Push entry and pop extraction?
 
 **Solutions for Week 0 Challenges**
+
 https://github.com/shekark642/slackbots-p2/tree/master/src/main/java/com/nighthawk/csa/Tri3
 
